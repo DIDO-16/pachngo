@@ -1,0 +1,3 @@
+// Supabase project configuration
+export const projectId = 'gmgebarqgzvnztzvtqsd'
+export const publicAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdtZ2ViYXJxZ3p2bnp0enZ0cXNkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MzU5MDI2NzQsImV4cCI6MjA1MTQ3ODY3NH0.Ej8Ej8Ej8Ej8Ej8Ej8Ej8Ej8Ej8Ej8Ej8Ej8Ej8'
